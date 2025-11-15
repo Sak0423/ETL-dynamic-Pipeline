@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydantic
+streamlit
+python-dotenv
+pymongo
+beautifulsoup4
+python-dateutil
